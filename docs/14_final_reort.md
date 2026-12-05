@@ -182,11 +182,11 @@ Table 1. 연구 대상자의 주중 수면시간 군별 일반적 특성 및 분
 
 1. 표별 생성 코드 대응
 
-| Table 1 (연구 대상자의 주중 수면시간 군별 일반적 특성 및 분포) | code/10_table1.ipynb |
+Table 1 (연구 대상자의 주중 수면시간 군별 일반적 특성 및 분포) : code/10_table1.ipynb
 
-| Table 2 (주 분석: 주중 수면 부족과 주관적 학업성적의 관련성) | code/11_regression.ipynb |
+Table 2 (주 분석: 주중 수면 부족과 주관적 학업성적의 관련성) : code/11_regression.ipynb
 
-| Table 3 (민감도분석 결과) | code/12_sensitivity.ipynb |
+Table 3 (민감도분석 결과) : code/12_sensitivity.ipynb
 
 2. 분석 코드 실행 순서
 
