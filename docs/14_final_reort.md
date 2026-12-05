@@ -180,7 +180,7 @@ Table 1. 연구 대상자의 주중 수면시간 군별 일반적 특성 및 분
 
 # 재현 정보
 
-1. 표별 생성 코드 대응
+1. 표별 생성 코드 노트북
 
 Table 1 (연구 대상자의 주중 수면시간 군별 일반적 특성 및 분포) : code/10_table1.ipynb
 
@@ -192,17 +192,14 @@ Table 3 (민감도분석 결과) : code/12_sensitivity.ipynb
 
 원시자료를 지정된 경로에 준비한 뒤 아래 순서대로 노트북을 실행함.
 
-① code/05_table1.ipynb
+① code/09_data_check.ipynb
 
-② code/06_regression.ipynb
+② code/10_table1.ipynb
 
-③ code/09_data_check.ipynb
+③ code/11_regression.ipynb
 
-④ code/10_table1.ipynb
+④ code/12_sensitivity.ipynb
 
-⑤ code/11_regression.ipynb
-
-⑥ code/12_sensitivity.ipynb
 
 3. 원시자료 출처 및 이용 안내
 
